@@ -1,0 +1,6 @@
+{
+  "name": "DESTINO DE DOCUMENTOS – CPI",
+  "description": "Sistema de Consulta e Orientação de Tramitação Documental do Comando de Policiamento do Interior (CPI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
