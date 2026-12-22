@@ -487,6 +487,15 @@ export const INITIAL_ASSUNTOS: AssuntoRecord[] = [
     palavrasChave: ['sindicancia', 'ips', 'processo administrativo', 'corregedoria', 'seçpa'],
     origemPdf: true,
   },
+  {
+    id: 'doc-65',
+    ord: '65',
+    assunto: 'ENVIO DE AUXÍLIO NATALIDADE',
+    destino: 'SBA/SEAD',
+    observacoes: '',
+    palavrasChave: ['auxilio', 'natalidade', 'beneficio', 'beneficios', 'assistencial', 'assistenciais', 'sba', 'sead', 'nascimento', 'filho'],
+    origemPdf: false,
+  },
 ];
 
 export const INITIAL_SIGLAS: SiglaRecord[] = [
@@ -505,6 +514,7 @@ export const INITIAL_SIGLAS: SiglaRecord[] = [
   { id: 'sigla-cpm', sigla: 'CPM', significado: 'COMANDO DE POLICIAMENTO METROPOLITANO', origemPdf: true },
   { id: 'sigla-pm5', sigla: 'PM5', significado: '5ª SEÇÃO DO EMG', origemPdf: true },
   { id: 'sigla-bepi', sigla: 'BEPI', significado: 'BATALHÃO ESPECIALIZADO DE POLICIAMENTO DO INTERIOR', origemPdf: true },
+  { id: 'sigla-sba-sead', sigla: 'SBA/SEAD', significado: 'SUPERVISÃO DE BENEFÍCIOS ASSISTENCIAIS', origemPdf: false },
 ];
 
 export const INITIAL_DESTINOS: DestinoRecord[] = [
@@ -523,6 +533,7 @@ export const INITIAL_DESTINOS: DestinoRecord[] = [
   { id: 'dest-qcg', sigla: 'QCG', nomeCompleto: '', descricao: 'Consta na tabela de assuntos (Premiação Pecuniária).', origemPdf: true },
   { id: 'dest-csc', sigla: 'CSC', nomeCompleto: 'Comando de Segurança Comunitária (CSC)', descricao: '', origemPdf: true },
   { id: 'dest-grupo-bd', sigla: 'GRUPO BANDO DE DADOS CPI', nomeCompleto: '', descricao: 'Consta na tabela de assuntos (Banco de Dados CPI).', origemPdf: true },
+  { id: 'dest-sba-sead', sigla: 'SBA/SEAD', nomeCompleto: 'SUPERVISÃO DE BENEFÍCIOS ASSISTENCIAIS', descricao: 'Envio de auxílio natalidade.', origemPdf: false },
 ];
 
 export function createInitialDatabase(): AppDatabase {

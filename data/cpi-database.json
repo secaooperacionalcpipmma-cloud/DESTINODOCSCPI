@@ -772,6 +772,26 @@
         "seçpa"
       ],
       "origemPdf": true
+    },
+    {
+      "id": "doc-65",
+      "ord": "65",
+      "assunto": "ENVIO DE AUXÍLIO NATALIDADE",
+      "destino": "SBA/SEAD",
+      "observacoes": "",
+      "palavrasChave": [
+        "auxilio",
+        "natalidade",
+        "beneficio",
+        "beneficios",
+        "assistencial",
+        "assistenciais",
+        "sba",
+        "sead",
+        "nascimento",
+        "filho"
+      ],
+      "origemPdf": false
     }
   ],
   "siglas": [
@@ -864,6 +884,12 @@
       "sigla": "BEPI",
       "significado": "BATALHÃO ESPECIALIZADO DE POLICIAMENTO DO INTERIOR",
       "origemPdf": true
+    },
+    {
+      "id": "sigla-sba-sead",
+      "sigla": "SBA/SEAD",
+      "significado": "SUPERVISÃO DE BENEFÍCIOS ASSISTENCIAIS",
+      "origemPdf": false
     }
   ],
   "destinos": [
@@ -971,6 +997,13 @@
       "nomeCompleto": "",
       "descricao": "Consta na tabela de assuntos (Banco de Dados CPI).",
       "origemPdf": true
+    },
+    {
+      "id": "dest-sba-sead",
+      "sigla": "SBA/SEAD",
+      "nomeCompleto": "SUPERVISÃO DE BENEFÍCIOS ASSISTENCIAIS",
+      "descricao": "Envio de auxílio natalidade.",
+      "origemPdf": false
     }
   ]
 }
